@@ -25,7 +25,7 @@ script: "mega" # это api интеграции, к которому будет
 недостаток - это небольшая задержка в ответе.
 
 Для максимальной скорости реакции, если вы используете HA OS, можно выключить `имитацию ответа` и воспользоваться 
-[аддоном](https://github.com/andvikt/mega_addon/tree/master/mega-updater), подробности в документации аддона.
+[аддоном](https://github.com/andvikt/mega_addon/tree/master/mega-proxy), подробности в документации аддона.
 
 Если у вас не HA OS, то вы можете настроить nginx самостоятельно, используя 
 [эту конфигурацию](https://raw.githubusercontent.com/andvikt/mega_addon/master/mega-proxy/nginx.conf) как пример.
